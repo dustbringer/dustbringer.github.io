@@ -25,6 +25,47 @@ function PapersPage() {
             <li>
               <Typography variant="body1">
                 <TitleStyled>
+                  The change of basis between dual canonical and
+                  Mirković–Vilonen bases in type A
+                </TitleStyled>{" "}
+                (Dec 2026); Tasman Fell, Tom Goertzen, Leonardo Maltoni, Anna
+                Romanov, Victor L. Zhang;{" "}
+                <LinkStyled href={"https://arxiv.org/abs/2612.34352"}>
+                  arXiv preprint
+                </LinkStyled>
+                .
+              </Typography>
+            </li>
+            <li>
+              <Typography variant="body1">
+                <TitleStyled>
+                  Table of mutant knots with at most 16 crossings
+                </TitleStyled>{" "}
+                (Nov 2026); Stavros Garoufalidis, Shana Yunsheng Li, Daniel
+                Tubbenhauer, Victor L. Zhang;{" "}
+                <LinkStyled href={"https://arxiv.org/abs/2611.40636"}>
+                  arXiv preprint
+                </LinkStyled>
+                ,{" "}
+                <LinkStyled
+                  href={"https://github.com/Shakugannotorch/knot_mutations"}
+                >
+                  data
+                </LinkStyled>
+                ,{" "}
+                <LinkStyled
+                  href={
+                    "https://github.com/dustbringer/knot-mutation-certificates"
+                  }
+                >
+                  code
+                </LinkStyled>
+                .
+              </Typography>
+            </li>
+            <li>
+              <Typography variant="body1">
+                <TitleStyled>
                   Lusztig–Vogan categories of equal rank 2
                 </TitleStyled>{" "}
                 (Aug 2026); Daniel Dunmore, Anna Romanov and Victor L. Zhang;{" "}
@@ -56,8 +97,8 @@ function PapersPage() {
                 <TitleStyled>
                   On detection probabilities of link invariants
                 </TitleStyled>{" "}
-                (Sep 2025); Abel Lacabanne, Daniel Tubbenhauer, Pedro Vaz, and
-                Victor L. Zhang;{" "}
+                (Sep 2025); Tuomas Kelomäki, Abel Lacabanne, Daniel Tubbenhauer,
+                Pedro Vaz, Victor L. Zhang;{" "}
                 <LinkStyled href={"https://arxiv.org/abs/2509.05574"}>
                   arXiv preprint
                 </LinkStyled>
